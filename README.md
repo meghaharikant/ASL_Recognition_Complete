@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SignSense — ASL Recognition Project
 
 ## Included
@@ -51,3 +52,7 @@ The alphabet guide provides simplified handshape illustrations and cues, not a s
 - A high random-split score is not proof of performance on unseen people.
 - Test different people, lighting, camera angles and backgrounds.
 - Before public deployment: restrict CORS to your domain, use HTTPS, add authentication/rate limits, and review camera/data privacy.
+=======
+# ASL_Recognition_Complete
+Real-time ASL (American Sign Language) Recognition using Machine Learning, Python, OpenCV, and MediaPipe. Detects hand gestures through a webcam and converts recognized signs (A–Z and Space) into text.
+>>>>>>> b020b9f877b4d41f36d0466a3b03a73e76c33f72
